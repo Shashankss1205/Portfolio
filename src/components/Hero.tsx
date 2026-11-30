@@ -19,7 +19,7 @@ export default function Hero() {
           className="mb-6"
         >
           <span className="inline-block px-4 py-1.5 text-xs font-mono tracking-widest uppercase text-accent border border-accent/20 rounded-full bg-accent/5">
-            IIT (BHU) Varanasi &bull; B.Tech 2026
+            Gurgaon, India
           </span>
         </motion.div>
 
@@ -50,7 +50,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.75 }}
           className="mt-4 text-sm sm:text-base text-muted/70 max-w-xl mx-auto"
         >
-          GSoC &apos;24 &apos;25 &bull; LFX &apos;24 &bull; SoB &apos;24 &apos;25 &bull; C4GT &apos;25 &bull; AmEx &apos;25 &bull; Blue Yonder &apos;24
+          I evaluate voice agents and build open-source tools for understanding code and forecasting time series.
         </motion.p>
 
         <motion.div

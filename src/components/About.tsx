@@ -39,8 +39,8 @@ export default function About() {
             About Me
           </h2>
           <h3 className="text-3xl sm:text-5xl font-bold mb-8">
-            Turning research into{" "}
-            <span className="gradient-text">real-world impact</span>
+            Research and{" "}
+            <span className="gradient-text">open source</span>
           </h3>
         </motion.div>
 
@@ -55,9 +55,7 @@ export default function About() {
               {personalInfo.bio}
             </p>
             <p className="text-muted leading-relaxed">
-              I&apos;ve worked across American Express, Google Summer of Code, Linux Foundation, 
-              Summer of Bitcoin, Code for GovTech, and Blue Yonder — spanning NLP, Computer Vision, 
-              RAG systems, and data science. I also built{" "}
+              Outside AmEx, I maintain sktime-mcp and mentor GSoC contributors at HumanAI. I also created{" "}
               <a
                 href="https://github.com/CodeGraphContext/CodeGraphContext"
                 target="_blank"
@@ -66,7 +64,7 @@ export default function About() {
               >
                 CodeGraphContext
               </a>
-              , an open-source tool with 3K+ stars that indexes code into knowledge graphs for AI assistants.
+              , which lets a coding assistant follow a function call across a repository.
             </p>
 
             {/* Education */}

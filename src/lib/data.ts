@@ -1,27 +1,27 @@
 export const personalInfo = {
   name: "Shashank Shekhar Singh",
-  tagline: "ML Engineer & Open Source Developer",
-  bio: "4th year B.Tech student at IIT (BHU) Varanasi, building at the intersection of Machine Learning, NLP, and Open Source. From Google Summer of Code to American Express, I turn research into real-world impact.",
+  tagline: "Research Scientist at American Express",
+  bio: "At American Express, I build evaluations for voice agents using knowledge graphs and process graphs. My earlier work used multimodal time series to anticipate what a customer might need next. I graduated from IIT (BHU), Varanasi, with a B.Tech in Mechanical Engineering in 2026.",
   email: "shashankshekharsingh1205@gmail.com",
   phone: "+91 8303130207",
   location: "Varanasi, India",
   github: "https://github.com/Shashankss1205",
   linkedin: "https://www.linkedin.com/in/shashank-shekhar-singh-121128254/",
-  portfolio: "https://shashankss1205.github.io/Portfolio/",
+  portfolio: "https://shashankss1205.netlify.app/",
 };
 
 export const stats = [
-  { label: "Internships", value: "8+" },
-  { label: "GitHub Stars", value: "3K+" },
-  { label: "Contributions", value: "300+" },
-  { label: "Hackathon Wins", value: "7+" },
+  { label: "CodeGraphContext downloads on PyPI", value: "255K+" },
+  { label: "GitHub stars on CodeGraphContext", value: "4.4K+" },
+  { label: "CodeGraphContext contributors", value: "240+" },
+  { label: "Languages indexed by CodeGraphContext", value: "25" },
 ];
 
 export const education = [
   {
     degree: "B.Tech in Mechanical Engineering",
     institution: "IIT (BHU), Varanasi",
-    cgpa: "8.37",
+    cgpa: "8.51 / 10",
     year: "2022 - 2026",
   },
   {
@@ -47,7 +47,8 @@ export const skills = {
     "Scikit-learn",
     "Hugging Face",
     "OpenCV",
-    "Langchain",
+    "LangChain", "LangGraph", "LlamaIndex", "PydanticAI", "DSPy",
+    "NumPy", "pandas", "vLLM", "Ollama", "Unsloth",
     "PySpark",
   ],
   tools: [
@@ -57,7 +58,7 @@ export const skills = {
     "Flask",
     "FastAPI",
     "SQLite3",
-    "Neo4j",
+    "Neo4j", "FalkorDB", "FAISS", "MCP",
     "Jupyter",
     "Kaggle",
     "GCP",
@@ -68,7 +69,7 @@ export const skills = {
     "RAG & Agents",
     "Computer Vision",
     "Generative AI",
-    "Data Science",
+    "Data Science", "Multimodal AI", "Fine-tuning", "Multi-agent Systems", "Agent Evaluation",
     "Zero/Few-shot Learning",
   ],
 };
@@ -76,11 +77,35 @@ export const skills = {
 export const experiences = [
   {
     company: "American Express",
+    role: "Research Scientist",
+    period: "Jul 2026 — Present",
+    location: "Gurgaon",
+    highlights: [
+      "Building a framework for evaluating voice agents using knowledge graphs and process graphs.",
+      "Developed a foundation model for proactive customer service using transaction history, usage patterns and demographic data. Incorporating multimodal activity sequences improved PRAGMA’s performance by 5%.",
+    ],
+  },
+  {
+    company: "HumanAI Foundation",
+    role: "GSoC Mentor & Maintainer",
+    period: "May 2026 — Present",
+    location: "Remote",
+    highlights: ["Mentoring four GSoC contributors, guiding project development and supporting the open-source community."],
+  },
+  {
+    company: "sktime",
+    role: "Software Intern",
+    period: "Apr 2026 — Jun 2026",
+    location: "Remote",
+    highlights: ["Built sktime-mcp so AI agents can discover and use time-series estimators. Continued with the project as its lead maintainer."],
+  },
+  {
+    company: "American Express",
     role: "ML Intern",
     period: "May 2025 — Jul 2025",
     location: "Gurgaon",
     highlights: [
-      "Built an end-to-end NLP tool to cluster 40,000+ monthly survey comments into meaningful topics in under 1 minute.",
+      "Built an end-to-end NLP tool to cluster 40,000+ monthly survey comments into meaningful topics in 40 seconds.",
       "Created a keyword-aware topic mapping system using unsupervised techniques to surface latent issues and sentiments.",
     ],
   },
@@ -91,7 +116,7 @@ export const experiences = [
     location: "Remote",
     highlights: [
       "Improved CRNN-based OCR with beam search decoding, attention mechanisms, and language models — 97% accuracy.",
-      "Deployed the pipeline as a web app for real-time inference and digitization of archival documents.",
+      "Served the TensorFlow and OpenCV pipeline through FastAPI for real-time inference and digitization of archival documents.",
     ],
   },
   {
@@ -100,8 +125,8 @@ export const experiences = [
     period: "May 2025 — Jul 2025",
     location: "Remote",
     highlights: [
-      "Developed a RAG system tailored for Bitcoin development, reducing hallucinations in API usage.",
-      "Integrated domain-specific retrieval over Bitcoin APIs, dev discussions, and protocol standards.",
+      "Built an MCP assistant over the bitcoin-dev mailing list with FAISS, sentence-transformers, LangChain and Ollama. It scored 0.82 BERTScore F1 on 72 questions.",
+      "Contributed three merged PRs to Braidpool’s Neo4j code graph for Python, JavaScript, TypeScript and Java dependencies.",
     ],
   },
   {
@@ -110,7 +135,7 @@ export const experiences = [
     period: "May 2025 — Jul 2025",
     location: "Remote",
     highlights: [
-      "Developed multilingual voice/text search combining speech-to-text with GPT tag generation.",
+      "Combined Gemini query translation, SarvamAI speech transcription and DSPy-generated character and setting tags with vector and fuzzy keyword search.",
       "Implemented hybrid semantic-keyword search enabling discovery in 330+ languages across 53K+ storybooks.",
     ],
   },
@@ -120,8 +145,8 @@ export const experiences = [
     period: "May 2024 — Jul 2024",
     location: "Remote",
     highlights: [
-      "Implemented CRNN architecture for text recognition in historical Spanish documents.",
-      "Applied data augmentation and fine-tuned model parameters for enhanced accuracy.",
+      "Paired CRAFT text detection with a CRNN recognizer trained with CTC loss to read 17th-century Spanish print.",
+      "Reached 95.8% character accuracy against an 80% target using rotation and Gaussian-noise augmentation.",
     ],
   },
   {
@@ -130,8 +155,8 @@ export const experiences = [
     period: "May 2024 — Jul 2024",
     location: "Remote",
     highlights: [
-      "Developed NLP-driven anonymization pipelines to redact sensitive entities in telecom datasets.",
-      "Automated pre-processing, entity masking, and validation using scalable open-source frameworks.",
+      "Combined 11 techniques including spaCy, Presidio, transformers, hashing and encryption to anonymize telecom logs while preserving their structure.",
+      "Validated the pipeline on 10 million log lines, reaching 97% recall and 95% precision for personally identifiable information.",
     ],
   },
   {
@@ -160,9 +185,16 @@ export const projects = [
   {
     title: "CodeGraphContext",
     description:
-      "A powerful CLI toolkit & MCP server that indexes local code into a knowledge graph for AI assistants. Scaled to 50K+ downloads and 3K+ GitHub stars within 8 months.",
+      "I created this MCP server and CLI so coding assistants can trace calls, inspect class hierarchies and find dead code across 25 languages. Tree-sitter and SCIP feed a Neo4j or FalkorDB graph. In its first 15 months the project reached 860+ forks and 780+ merged pull requests. I authored 1,300+ commits.",
     tags: ["Python", "Neo4j", "MCP", "Knowledge Graph"],
     link: "https://github.com/CodeGraphContext/CodeGraphContext",
+    featured: true,
+  },
+  {
+    title: "sktime-mcp",
+    description: "An agent interface for sktime. It lets an AI assistant discover forecasting tools and use them through the Model Context Protocol. I created the project during my sktime internship and continue to maintain it.",
+    tags: ["Python", "sktime", "MCP", "Time series"],
+    link: "https://github.com/sktime/sktime-mcp",
     featured: true,
   },
   {
@@ -194,20 +226,20 @@ export const projects = [
 export const openSource = [
   {
     title: "CodeGraphContext",
-    description: "CLI toolkit & MCP server — 3K+ stars, 50K+ downloads",
+    description: "Accepted into GC.OS. Presented CodeGraphContext at the 2026 GSoC Mentor Summit in Germany.",
     role: "Creator & Maintainer",
     link: "https://github.com/CodeGraphContext/CodeGraphContext",
   },
   {
     title: "HumanAI Foundation",
-    description: "GSoC 2026 Mentor — mentoring 10+ mentees",
+    description: "GSoC 2026 Mentor — mentoring four contributors",
     role: "Maintainer",
     link: "https://github.com/humanai-foundation",
   },
   {
-    title: "Sktime-MCP",
-    description: "MCP layer on top of sktime package",
-    role: "Maintainer",
+    title: "sktime-mcp",
+    description: "Presented “Agentic Forecasting with sktime” at WeAreDevelopers Conference India 2026 in Bengaluru.",
+    role: "Creator & Lead Maintainer",
     link: "https://github.com/sktime/sktime-mcp/",
   },
 ];
@@ -221,7 +253,8 @@ export const achievements = [
   "First runner-up — Asteroid Venture, NSSC, IIT Kharagpur",
   "Second runner-up — Byte Synergy 2.0 by Zense, IIIT Bangalore",
   "Finalist — Dark Patterns Buster Hackathon (DPBH-2023) at IIT BHU",
-  "Kaggle Dataset Contributor — 4000+ views, Official Trending Datasets",
+  "Kaggle Dataset Contributor — 6,000+ views, Official Trending Datasets",
+  "Codeforces Pupil (peak rating 1317) and 450+ problems solved on LeetCode",
   "Problem Setter — DeepLearn 2024, 11th Intl. School on Deep Learning",
 ];
 
@@ -234,7 +267,7 @@ export const responsibilities = [
   },
   {
     title: "Core Team — Robotics Club, IIT BHU",
-    period: "Jul 2023 — Present",
+    period: "2023 — 2025",
     description:
       "Coordinated Mazex, ROS Installation fest. Conducted workshops on AI/ML and Computer Vision.",
   },
@@ -245,7 +278,7 @@ export const publications = [
     title: "OCR Approaches for Humanities",
     description:
       "An OCR pipeline combining CRNN with CRAFT for precise text localization and recognition with 95% character-level accuracy.",
-    link: "https://link.springer.com",
+    link: "https://doi.org/10.1515/dsll-2024-0013",
   },
 ];
 

@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shashank Shekhar Singh — ML Engineer & Open Source Developer",
+  title: "Shashank Shekhar Singh — Research Scientist at American Express",
   description:
-    "Portfolio of Shashank Shekhar Singh — 4th year B.Tech at IIT (BHU) Varanasi. ML Engineer, GSoC contributor, open-source builder with 3K+ GitHub stars.",
+    "Shashank Shekhar Singh researches voice-agent evaluation and foundation models at American Express. Creator of CodeGraphContext and sktime-mcp, and GSoC mentor at HumanAI.",
   keywords: [
     "Shashank Shekhar Singh",
     "IIT BHU",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     "CodeGraphContext",
   ],
   openGraph: {
-    title: "Shashank Shekhar Singh — ML Engineer & Open Source Developer",
+    title: "Shashank Shekhar Singh — Research Scientist at American Express",
     description:
-      "ML Engineer at the intersection of NLP, Computer Vision, and Open Source. GSoC '24 '25 | LFX '24 | AmEx '25.",
+      "Voice-agent evaluation at American Express, graph-based code search with CodeGraphContext, and time-series forecasting with sktime.",
     type: "website",
   },
 };
