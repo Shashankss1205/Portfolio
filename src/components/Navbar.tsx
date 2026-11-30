@@ -26,11 +26,7 @@ export default function Navbar() {
           atTop ? "bg-transparent" : "bg-[#050505]/80 backdrop-blur-xl border-b border-white/5"
         }`}
       >
-        <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
-          <a href="#" className="text-xl font-bold gradient-text tracking-tight">
-            SS.
-          </a>
-
+        <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-end md:justify-center">
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
               <a
