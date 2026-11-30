@@ -32,9 +32,12 @@ function ExperienceCard({
 
       <div className="rounded-2xl bg-card border border-card-border p-6 card-hover">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-          <div>
-            <h4 className="text-lg font-semibold text-foreground">{exp.company}</h4>
-            <p className="text-sm text-accent">{exp.role}</p>
+          <div className="flex items-center gap-4">
+            <img src={exp.logo} alt="" width={48} height={48} className="h-12 w-12 shrink-0 rounded-xl bg-white object-contain p-1" />
+            <div>
+              <h4 className="text-lg font-semibold text-foreground">{exp.company}</h4>
+              <p className="text-sm text-accent">{exp.role}</p>
+            </div>
           </div>
           <div className="flex items-center gap-3 text-xs text-muted font-mono shrink-0">
             <span>{exp.location}</span>
@@ -60,6 +63,7 @@ function ExperienceCard({
         </motion.div>
 
         <button
+          aria-expanded={expanded}
           onClick={() => setExpanded(!expanded)}
           className="mt-3 flex items-center gap-1 text-xs text-muted hover:text-accent transition-colors"
         >

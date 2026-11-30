@@ -8,6 +8,7 @@ import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
+import TalksAndWriting from "@/components/TalksAndWriting";
 import Achievements from "@/components/Achievements";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -34,6 +35,8 @@ export default function Home() {
           <Experience />
           <div className="section-divider" />
           <Projects />
+          <div className="section-divider" />
+          <TalksAndWriting />
           <div className="section-divider" />
           <Achievements />
           <div className="section-divider" />

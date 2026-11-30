@@ -77,6 +77,7 @@ export const skills = {
 export const experiences = [
   {
     company: "American Express",
+    logo: "https://avatars.githubusercontent.com/u/3853301?s=96&v=4",
     role: "Research Scientist",
     period: "Jul 2026 — Present",
     location: "Gurgaon",
@@ -87,13 +88,25 @@ export const experiences = [
   },
   {
     company: "HumanAI Foundation",
+    logo: "https://avatars.githubusercontent.com/u/155279392?s=96&v=4",
     role: "GSoC Mentor & Maintainer",
     period: "May 2026 — Present",
     location: "Remote",
     highlights: ["Mentoring four GSoC contributors, guiding project development and supporting the open-source community."],
   },
   {
+    company: "CodeGraphContext",
+    logo: "https://avatars.githubusercontent.com/u/254547472?s=96&v=4",
+    role: "Creator & Maintainer",
+    period: "Jul 2025 — Present",
+    location: "Open source",
+    highlights: [
+      "Built a CLI and MCP server that let developers and coding agents trace calls and dependencies across a repository. I maintain the indexers and review contributions from the community.",
+    ],
+  },
+  {
     company: "sktime",
+    logo: "https://avatars.githubusercontent.com/u/56396127?s=96&v=4",
     role: "Software Intern",
     period: "Apr 2026 — Jun 2026",
     location: "Remote",
@@ -101,6 +114,7 @@ export const experiences = [
   },
   {
     company: "American Express",
+    logo: "https://avatars.githubusercontent.com/u/3853301?s=96&v=4",
     role: "ML Intern",
     period: "May 2025 — Jul 2025",
     location: "Gurgaon",
@@ -111,6 +125,7 @@ export const experiences = [
   },
   {
     company: "Google Summer of Code — HumanAI",
+    logo: "https://avatars.githubusercontent.com/u/155279392?s=96&v=4",
     role: "ML Intern (2025)",
     period: "May 2025 — Jul 2025",
     location: "Remote",
@@ -121,6 +136,7 @@ export const experiences = [
   },
   {
     company: "Summer of Bitcoin — Braidpool",
+    logo: "https://avatars.githubusercontent.com/u/144498860?s=96&v=4",
     role: "NLP Intern (2025)",
     period: "May 2025 — Jul 2025",
     location: "Remote",
@@ -131,6 +147,7 @@ export const experiences = [
   },
   {
     company: "Code for GovTech — Pratham Books",
+    logo: "https://avatars.githubusercontent.com/u/5363735?s=96&v=4",
     role: "ML Intern (C4GT 2025)",
     period: "May 2025 — Jul 2025",
     location: "Remote",
@@ -141,6 +158,7 @@ export const experiences = [
   },
   {
     company: "Google Summer of Code — HumanAI",
+    logo: "https://avatars.githubusercontent.com/u/155279392?s=96&v=4",
     role: "ML Intern (2024)",
     period: "May 2024 — Jul 2024",
     location: "Remote",
@@ -151,6 +169,7 @@ export const experiences = [
   },
   {
     company: "Linux Foundation Mentorship (LFX)",
+    logo: "https://avatars.githubusercontent.com/u/1040002?s=96&v=4",
     role: "ML Intern",
     period: "May 2024 — Jul 2024",
     location: "Remote",
@@ -161,6 +180,7 @@ export const experiences = [
   },
   {
     company: "Summer of Bitcoin — Libbitcoin",
+    logo: "https://avatars.githubusercontent.com/u/4434452?s=96&v=4",
     role: "Software Development Intern (2024)",
     period: "May 2024 — Jul 2024",
     location: "Remote",
@@ -171,6 +191,7 @@ export const experiences = [
   },
   {
     company: "Blue Yonder",
+    logo: "https://avatars.githubusercontent.com/u/6234170?s=96&v=4",
     role: "ML/DS Intern",
     period: "May 2024 — Jul 2024",
     location: "Hyderabad",
@@ -260,6 +281,11 @@ export const achievements = [
 
 export const responsibilities = [
   {
+    title: "Power Contributor · DPG Dialogues",
+    period: "December 2025 · Delhi",
+    description: "Joined contributors building digital public goods to discuss how open-source projects can serve the public interest.",
+  },
+  {
     title: "Head of COPS IG, IIT BHU",
     period: "Jul 2024 — May 2025",
     description:
@@ -287,6 +313,8 @@ export const navLinks = [
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Talks", href: "#talks" },
+  { label: "Writing", href: "#writing" },
   { label: "Achievements", href: "#achievements" },
   { label: "Contact", href: "#contact" },
 ];
